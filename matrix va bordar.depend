@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1770723011 source:c:\users\kasra\desktop\daneshgah 1\matrix va bordar\demonstration1.cpp
+	<iostream>
+	"matrix_libary.h"
+
+1770762876 c:\users\kasra\desktop\daneshgah 1\matrix va bordar\matrix_libary.h
+
+1770762876 source:c:\users\kasra\desktop\daneshgah 1\matrix va bordar\matrix_libary.cpp
+	"matrix_libary.h"
+	<iostream>
+	<cmath>
+
+1770845444 source:c:\users\kasra\desktop\matrix va bordar\demonstration1.cpp
+	<iostream>
+	"matrix_libary.h"
+
+1770844792 c:\users\kasra\desktop\matrix va bordar\matrix_libary.h
+
+1770844792 source:c:\users\kasra\desktop\matrix va bordar\matrix_libary.cpp
+	"matrix_libary.h"
+	<iostream>
+	<cmath>
+
